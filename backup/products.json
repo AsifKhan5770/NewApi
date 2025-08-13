@@ -1,0 +1,5 @@
+[
+  { "name": "Cream", "cat":"SkinCare", "price": 100 },
+  { "name": "Shampoo", "cat":"HairCare", "price": 200 },
+  { "name": "Fashwash", "cat":"FaceCare", "price": 300 }
+]
